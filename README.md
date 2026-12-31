@@ -1,16 +1,16 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Stuard Rafael Huarcaya Granados: Ingeniero de Sistemas. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “Y si lo refactorizo?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Stuard Rafael Huarcaya Granados: Systems Engineer. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “What if I refactor it?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Stuard Rafael Huarcaya Granados</b> · Ingeniero de Sistemas</p>
+<p align="center"><b>Stuard Rafael Huarcaya Granados</b> · Systems Engineer</p>
 <p align="center"><a href="https://rafael-portafolio.vercel.app/"><img src="./assets/links/website.svg" alt="rafael-portafolio.vercel.app" height="28"></a> <a href="mailto:huarcayarafael@gmail.com"><img src="./assets/links/email.svg" alt="huarcayarafael@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/stuardhuarcaya/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-**In focus.** Soy Rafael, desarrollador Full Stack e Ingeniero de Sistemas. Trabajo con Laravel, React y TypeScript, y también construyo con .NET. Me gusta crear sistemas web que resuelvan problemas reales.
+**In focus.** I'm Rafael, a Full Stack developer and Systems Engineer. I work with Laravel, React and TypeScript, and I also build with .NET. I enjoy creating web systems that solve real problems.
 
-**Currently hyperfocused on:** Profundizando en .NET y SQL Server.
+**Currently hyperfocused on:** Going deeper into .NET and SQL Server.
 
 #### Signal
 
@@ -37,6 +37,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Gracias por pasar por aquí. Si tienes un proyecto o una vacante, conversemos." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for stopping by. Got a project or an open role? Let's talk." src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
